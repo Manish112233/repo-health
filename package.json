@@ -1,0 +1,17 @@
+{
+  "name": "repo-health",
+  "version": "1.0.0",
+  "description": "Check if your repository is complete and production-ready",
+  "type": "module",
+  "bin": {
+    "repo-health": "./bin/index.js"
+  },
+  "keywords": [
+    "github",
+    "repository",
+    "health",
+    "cli",
+    "developer-tools"
+  ],
+  "license": "MIT"
+}
