@@ -1,14 +1,14 @@
 {
   "name": "repo-health",
   "version": "1.0.0",
-  "description": "Check if your repository is complete and production-ready",
+  "description": "A zero-config CLI that checks if your repository is complete, professional, and ready to share",
   "type": "module",
   "bin": {
     "repo-health": "./bin/index.js"
   },
   "keywords": [
-    "github",
     "repository",
+    "github",
     "health",
     "cli",
     "developer-tools"
